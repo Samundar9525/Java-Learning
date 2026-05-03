@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java DSA Daily Kit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">J</span>
+      <div>
+        <h1>Java DSA Daily Kit</h1>
+        <p>Searchable Java basics for coding interviews and day-to-day DSA practice.</p>
+      </div>
+    </div>
+
+    <label class="search-wrap" for="searchInput">
+      <span>Search</span>
+      <input id="searchInput" type="search" placeholder="array, hashmap, bfs, comparator..." autocomplete="off">
+    </label>
+  </header>
+
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <span>Sections</span>
+        <strong id="topicCount">0 topics</strong>
+      </div>
+      <nav id="sectionTabs" class="section-tabs" aria-label="DSA sections"></nav>
+    </aside>
+
+    <section class="content">
+      <div class="hero-panel">
+        <div>
+          <span class="eyebrow">Java + DSA reference</span>
+          <h2>Pick a topic. Watch the code type itself. See the output beside it.</h2>
+        </div>
+        <div class="stats">
+          <span><strong id="sectionCount">0</strong> sections</span>
+          <span><strong>O(1)</strong> quick search</span>
+        </div>
+      </div>
+
+      <div id="topicGrid" class="topic-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="workspace" aria-label="Code preview">
+      <div class="panel code-panel">
+        <div class="panel-head">
+          <div>
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span id="activeTitle">Select a topic</span>
+        </div>
+        <pre><code id="codeBlock"></code><span class="cursor"></span></pre>
+      </div>
+
+      <div class="panel output-panel">
+        <div class="panel-head">
+          <span>Output</span>
+          <button id="copyBtn" type="button">Copy Code</button>
+        </div>
+        <pre id="outputBlock"></pre>
+        <div class="tips">
+          <strong>Use when:</strong>
+          <p id="useCase">Choose a topic to see where it helps in DSA questions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Built as a compact Java DSA notebook for arrays, maps, sets, queues, graphs, DP, and common patterns.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
